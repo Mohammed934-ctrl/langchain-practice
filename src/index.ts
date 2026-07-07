@@ -10,7 +10,7 @@ const model = new ChatGroq({
     temperature: 1,      // 0 = consistent answers, 1 = creative/random
     maxTokens: 20,      // limit how long the reply is
 });
-
+ 
 async function main() {
   const response = await model.invoke([
     new SystemMessage("You are a helpful  teacher"),
